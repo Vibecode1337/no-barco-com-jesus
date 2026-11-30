@@ -1,4 +1,4 @@
-import { BookOpen, MessageCircle } from 'lucide-react';
+import { BookOpen, MessageCircle, ShoppingBag } from 'lucide-react';
 import { BookPlaceholder } from '@/components/book-placeholder';
 import { TrackedPurchaseLink } from '@/components/tracked-purchase-link';
 import { siteConfig } from '@/lib/site-config';
@@ -22,16 +22,61 @@ export function BuySection() {
         </header>
 
         <div className="purchase-grid mt-12">
-          <article className="purchase-card purchase-card--featured">
+          <article className="purchase-card purchase-card--featured purchase-card--kiwify">
             <div className="purchase-card__visual">
-              <span className="purchase-card__badge">
-                Autografado pela autora
-              </span>
-              <BookPlaceholder compact label="Livro físico · 340 páginas" />
+              <span className="purchase-card__badge">Canal principal</span>
+              <BookPlaceholder compact label="E-book digital · Kiwify" />
             </div>
             <div className="purchase-card__content">
               <div className="purchase-card__edition">
                 <span>01</span>
+                <p className="eyebrow">E-book · Kiwify</p>
+              </div>
+              <h3>{siteContent.purchase.kiwifyHeading}</h3>
+              <p className="purchase-card__description">
+                {siteContent.purchase.kiwifyDescription}
+              </p>
+              <ul className="purchase-card__details">
+                {siteContent.purchase.kiwifyDetails.map((detail) => (
+                  <li key={detail}>{detail}</li>
+                ))}
+              </ul>
+              <div className="purchase-card__price">
+                <span>Valor</span>
+                <strong>{siteContent.purchase.kiwifyPrice}</strong>
+              </div>
+              {siteConfig.kiwifyUrl ? (
+                <TrackedPurchaseLink
+                  ariaLabel="Comprar o e-book pela Kiwify"
+                  className="button button--primary w-full"
+                  destination="kiwify"
+                  href={siteConfig.kiwifyUrl}
+                >
+                  <ShoppingBag aria-hidden="true" />
+                  <span>{siteContent.purchase.kiwifyButton}</span>
+                </TrackedPurchaseLink>
+              ) : (
+                <span
+                  aria-disabled="true"
+                  className="button button--primary w-full cursor-not-allowed opacity-65"
+                >
+                  <ShoppingBag aria-hidden="true" />
+                  <span>{siteContent.purchase.kiwifyUnavailable}</span>
+                </span>
+              )}
+            </div>
+          </article>
+
+          <article className="purchase-card">
+            <div className="purchase-card__visual">
+              <span className="purchase-card__badge">
+                Autografado pela autora
+              </span>
+              <BookPlaceholder compact label="Livro físico · 341 páginas" />
+            </div>
+            <div className="purchase-card__content">
+              <div className="purchase-card__edition">
+                <span>02</span>
                 <p className="eyebrow">Livro físico</p>
               </div>
               <h3>{siteContent.purchase.physicalHeading}</h3>
@@ -45,12 +90,12 @@ export function BuySection() {
               </ul>
               <div className="purchase-card__price">
                 <span>Valor</span>
-                <strong>{siteContent.purchase.physicalPrice}</strong>
+                <strong>{siteContent.purchase.physicalPrice} + frete</strong>
               </div>
               {siteConfig.whatsappUrl ? (
                 <TrackedPurchaseLink
                   ariaLabel="Comprar o livro físico pelo WhatsApp"
-                  className="button button--primary w-full"
+                  className="button button--secondary w-full"
                   destination="whatsapp"
                   href={siteConfig.whatsappUrl}
                 >
@@ -59,8 +104,8 @@ export function BuySection() {
                 </TrackedPurchaseLink>
               ) : (
                 <span
+                  className="button button--secondary w-full cursor-not-allowed opacity-65"
                   aria-disabled="true"
-                  className="button button--primary w-full cursor-not-allowed opacity-65"
                 >
                   <MessageCircle aria-hidden="true" />
                   <span>{siteContent.purchase.physicalButton}</span>
@@ -68,7 +113,7 @@ export function BuySection() {
               )}
               <p className="purchase-card__note">
                 {siteConfig.whatsappUrl
-                  ? `Atendimento pelo número ${siteConfig.whatsappNumber}`
+                  ? `Compra e consulta de envio pelo número ${siteConfig.whatsappNumber}`
                   : '[PLACEHOLDER: WhatsApp oficial ainda não fornecido]'}
               </p>
             </div>
@@ -77,15 +122,12 @@ export function BuySection() {
           <article className="purchase-card">
             <div className="purchase-card__visual">
               <span className="purchase-card__badge">Venda pela Amazon</span>
-              <BookPlaceholder
-                compact
-                label="E-book Kindle · Venda pela Amazon"
-              />
+              <BookPlaceholder compact label="E-book Kindle · Amazon" />
             </div>
             <div className="purchase-card__content">
               <div className="purchase-card__edition">
-                <span>02</span>
-                <p className="eyebrow">E-book</p>
+                <span>03</span>
+                <p className="eyebrow">E-book · Amazon</p>
               </div>
               <h3>{siteContent.purchase.ebookHeading}</h3>
               <p className="purchase-card__description">
@@ -121,7 +163,7 @@ export function BuySection() {
               )}
               {!siteConfig.amazonUrl && (
                 <p className="purchase-card__note">
-                  [PLACEHOLDER: link oficial da Amazon ainda não fornecido]
+                  [PLACEHOLDER: inserir link oficial da Amazon]
                 </p>
               )}
             </div>

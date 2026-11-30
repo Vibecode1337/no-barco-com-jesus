@@ -1,4 +1,4 @@
-import { BookOpen, MessageCircle } from 'lucide-react';
+import { BookOpen, MessageCircle, ShoppingBag } from 'lucide-react';
 import { TrackedPurchaseLink } from '@/components/tracked-purchase-link';
 import { siteConfig } from '@/lib/site-config';
 import { siteContent } from '@/lib/site-content';
@@ -10,13 +10,36 @@ export function PurchaseLinks({
   compact = false,
 }: PurchaseLinksProps) {
   const common = compact ? 'button button--compact' : 'button';
+  const physicalVariant = siteConfig.kiwifyUrl
+    ? 'button--secondary'
+    : 'button--primary';
   return (
     <div
       className={`flex flex-col gap-3 sm:flex-row sm:flex-wrap ${className}`}
     >
+      {siteConfig.kiwifyUrl ? (
+        <TrackedPurchaseLink
+          ariaLabel="Comprar o e-book pela Kiwify"
+          className={`${common} button--primary`}
+          destination="kiwify"
+          href={siteConfig.kiwifyUrl}
+        >
+          <ShoppingBag aria-hidden="true" />
+          <span>{siteContent.purchase.kiwifyButton}</span>
+        </TrackedPurchaseLink>
+      ) : (
+        <span
+          aria-disabled="true"
+          className={`${common} button--primary cursor-not-allowed opacity-65`}
+          title="Link da Kiwify ainda não informado"
+        >
+          <ShoppingBag aria-hidden="true" />
+          <span>{siteContent.purchase.kiwifyUnavailable}</span>
+        </span>
+      )}
       {siteConfig.whatsappUrl ? (
         <TrackedPurchaseLink
-          className={`${common} button--primary`}
+          className={`${common} ${physicalVariant}`}
           destination="whatsapp"
           href={siteConfig.whatsappUrl}
         >
@@ -26,7 +49,7 @@ export function PurchaseLinks({
       ) : (
         <span
           aria-disabled="true"
-          className={`${common} button--primary cursor-not-allowed opacity-65`}
+          className={`${common} ${physicalVariant} cursor-not-allowed opacity-65`}
           title="WhatsApp oficial ainda não informado"
         >
           <MessageCircle aria-hidden="true" />

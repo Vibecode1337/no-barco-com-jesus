@@ -1,42 +1,36 @@
 export const siteContent = {
   hero: {
     eyebrow: 'Uma obra de fé, recomeços e reconstrução',
-    statement: 'Da rejeição à paz que restaura o coração.',
+    statement:
+      'Há dores que não escolhemos. Mas podemos escolher como atravessá-las.',
     description:
-      'Uma jornada pelas marcas da rejeição, pelas perdas e pelo luto, pelos momentos de tempestade e pela fé que pode nos sustentar durante a travessia.',
+      'No Barco com Jesus é uma jornada entre psicologia, fé e experiência de vida para quem deseja ressignificar feridas de rejeição e encontrar um caminho de paz.',
   },
   about: {
     heading: 'Uma travessia entre dor, fé e reconstrução.',
     introduction:
-      'Nesta obra sensível e profunda, Simone Leite compartilha uma jornada real de dor, fé e restauração emocional. A partir da própria experiência de vida e de seu olhar como psicóloga, conduz a leitora por reflexões sobre espiritualidade, mostrando que é possível atravessar os processos mais difíceis sem caminhar sozinha.',
+      'No Barco com Jesus reúne testemunho pessoal, reflexões psicológicas e espiritualidade cristã. A partir de sua própria história, Simone Leite percorre experiências de rejeição, perdas e recomeços, convidando o leitor a olhar para sua trajetória com mais compreensão e fé.',
     proposition:
-      'Entre experiências pessoais e reflexões construídas ao longo de sua trajetória, a autora mostra que seguir em frente não significa apagar o que aconteceu, mas aprender a olhar para a própria história de uma nova maneira — encontrando, mesmo em meio à dor, caminhos possíveis de reconstrução, sentido e paz.',
-    themes: [
-      'As marcas da rejeição',
-      'Perdas, luto e recomeços',
-      'A fé durante as tempestades da vida',
-    ],
-    audience:
-      'Para mulheres que aprenderam a ser fortes cedo demais, mas continuam carregando dores silenciosas no coração. Mulheres que viveram rejeição, abandono emocional, culpa, perdas profundas ou sentem que sua autoestima foi ferida pela dor.',
+      'Ao longo da obra, a autora aproxima fé, identidade e autoconhecimento de temas como perdão ao outro e a si mesma, relacionamentos e reconstrução pessoal. Não como uma promessa de solução para todas as dores, mas como reflexões para quem deseja compreender melhor a própria história.',
   },
   features: [
     {
       number: '01',
-      title: 'Rejeição e valor pessoal',
+      title: 'Rejeição e identidade',
       description:
-        'Reflexões sobre as marcas deixadas pela rejeição e a maneira como elas atravessam a história de cada pessoa.',
+        'Reflexões sobre as marcas deixadas pela rejeição e seus efeitos na forma como cada pessoa percebe a si mesma.',
     },
     {
       number: '02',
-      title: 'Perdas e reconstrução',
+      title: 'Perdão, autoconhecimento e novos caminhos',
       description:
-        'Uma travessia por perdas, luto, recomeços e pelos caminhos possíveis de reconstrução.',
+        'Um olhar para o perdão, as relações e os caminhos de reconstrução que podem nascer ao compreender a própria história.',
     },
     {
       number: '03',
-      title: 'Fé em meio à tempestade',
+      title: 'Fé, perdas e restauração',
       description:
-        'A fé como sustento nos momentos em que a vida parece nos lançar em meio à tempestade.',
+        'A espiritualidade cristã em diálogo com perdas, lutos, recomeços e as travessias que marcam a vida.',
     },
   ],
   featuresHeading: 'Marcas da travessia.',
@@ -135,31 +129,34 @@ export const siteContent = {
   ],
   purchase: {
     heading: 'Entre no barco. Comece sua leitura.',
-    introduction:
-      'Receba o livro físico autografado, vendido diretamente pela autora pelo WhatsApp, ou escolha o e-book na Amazon.',
+    introduction: 'Escolha a edição que melhor se encaixa na sua leitura.',
+    kiwifyHeading: 'E-book — Edição digital',
+    kiwifyDescription: 'A edição digital de No Barco com Jesus pela Kiwify.',
+    kiwifyPrice: 'R$ 39,90',
+    kiwifyDetails: [
+      'Formato atual: PDF · 339 páginas',
+      'Acesso imediato após a confirmação da compra',
+    ],
+    kiwifyButton: 'COMPRAR E-BOOK NA KIWIFY',
+    kiwifyUnavailable: 'E-BOOK NA KIWIFY · LINK PENDENTE',
     physicalHeading: 'Livro físico autografado',
     physicalButton: 'QUERO MEU LIVRO AUTOGRAFADO',
-    ebookButton: 'COMPRAR E-BOOK NA AMAZON',
     physicalDescription:
       'Um exemplar autografado por Simone Leite, vendido diretamente pela autora. Consulte frete e prazo pelo WhatsApp antes de comprar.',
     physicalPrice: 'R$ 84,90',
     physicalDetails: [
-      '340 páginas · Formato 16 × 23 cm',
+      '341 páginas · Formato 16 × 23 cm',
       'Brochura com acabamento fosco',
       'Miolo em preto e branco · Papel Pólen 80 g',
       'Envio para todo o Brasil.',
       'Frete calculado de acordo com o CEP do comprador.',
     ],
-    ebookHeading: 'E-book — leitura digital',
+    ebookHeading: 'E-book — Edição Kindle',
     ebookDescription:
-      'A edição digital de No Barco com Jesus: reflexões sobre espiritualidade cristã, feridas emocionais e recomeços.',
+      'Uma alternativa para leitores que preferem o ambiente Kindle da Amazon.',
     ebookPrice: 'R$ 39,90',
-    ebookDetails: [
-      'E-book Kindle · Português',
-      '213 páginas na edição digital, conforme a Amazon',
-      'Publicado em 5 de novembro de 2025',
-      'Compatível com leitor de tela',
-    ],
+    ebookDetails: ['213 páginas', 'Venda e acesso pela Amazon'],
+    ebookButton: 'COMPRAR E-BOOK NA AMAZON',
   },
   faq: [
     {
@@ -183,9 +180,25 @@ export const siteContent = {
         'O prazo varia conforme a localidade e a modalidade de envio escolhida.',
     },
     {
-      question: 'Como funciona a compra do e-book?',
+      question: 'Qual é a diferença entre os e-books da Kiwify e da Amazon?',
       answer:
-        'O e-book é adquirido diretamente pela Amazon e fica disponível para leitura no Kindle e em dispositivos compatíveis com o aplicativo Kindle.',
+        'Na Kiwify, o e-book está disponível em PDF, com 339 páginas. Na Amazon, a edição Kindle tem 213 páginas. O livro físico autografado tem 341 páginas. A contagem varia conforme a diagramação de cada edição.',
+    },
+    {
+      question: 'Como acesso o e-book?',
+      answer:
+        'Na Kiwify, o acesso é imediato após a confirmação da compra. Na Amazon, a edição digital é lida no Kindle ou em dispositivos compatíveis com o aplicativo Kindle.',
+    },
+    {
+      question: 'Onde obtenho suporte sobre minha compra?',
+      answer:
+        'Para o livro físico, fale com a autora pelo WhatsApp. Para suporte ao e-book, escreva para',
+      supportEmail: true,
+    },
+    {
+      question: 'Qual é o prazo para solicitar reembolso na Kiwify?',
+      answer:
+        'O comprador poderá solicitar o reembolso em até 7 dias corridos após a compra.',
     },
   ],
   closing: {
@@ -196,8 +209,7 @@ export const siteContent = {
   footer: {
     description:
       'Psicóloga há 24 anos, escritora e criadora do Café com a Vida.',
-    contact: 'WhatsApp: +55 22 99836-0822',
     privacy:
-      'Este site não possui cadastro, não recebe pagamentos e não armazena diretamente dados de clientes. Os botões de compra direcionam para WhatsApp e Amazon, que tratam os dados conforme suas próprias políticas. A hospedagem na Vercel pode processar dados técnicos de acesso, como endereço IP e registros de segurança. Utilizamos o Meta Pixel para mensurar visitas e interações com os botões de compra.',
+      'Este site não possui cadastro, não recebe pagamentos e não armazena diretamente dados de clientes. Os botões de compra direcionam para WhatsApp, Kiwify e Amazon, que tratam os dados conforme suas próprias políticas. A hospedagem na Vercel pode processar dados técnicos de acesso, como endereço IP e registros de segurança.',
   },
 } as const;

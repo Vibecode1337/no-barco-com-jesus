@@ -47,7 +47,13 @@ export function SiteFooter() {
                 className="inline-flex min-h-11 items-center underline underline-offset-4"
                 aria-label="Contato pelo WhatsApp (abre em nova aba)"
               >
-                {siteContent.footer.contact}
+                WhatsApp · {siteConfig.whatsappNumber}
+              </a>
+              <a
+                href={`mailto:${siteConfig.supportEmail}`}
+                className="inline-flex min-h-11 max-w-full items-center break-all underline underline-offset-4"
+              >
+                {siteConfig.supportEmail}
               </a>
               <a
                 href={siteConfig.instagramUrl}
@@ -73,6 +79,9 @@ export function SiteFooter() {
             </summary>
             <p className="mt-3 text-xs leading-6 text-background/65">
               {siteContent.footer.privacy}
+              {siteConfig.metaPixelEnabled
+                ? ' O Meta Pixel é utilizado para mensurar visitas e interações com os botões de compra.'
+                : ''}
             </p>
           </details>
           <a href="#inicio">Voltar ao início ↑</a>

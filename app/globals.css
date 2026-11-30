@@ -757,6 +757,9 @@
   .purchase-card--featured {
     border-color: color-mix(in oklab, var(--primary) 24%, transparent);
   }
+  .purchase-card--kiwify {
+    box-shadow: 0 28px 80px color-mix(in oklab, var(--primary) 18%, transparent);
+  }
   .purchase-card__visual {
     position: relative;
     display: grid;
@@ -1117,7 +1120,7 @@
     grid-template-columns: 1.15fr 0.85fr;
   }
   .purchase-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 

@@ -2,7 +2,11 @@ import { siteContent } from '@/lib/site-content';
 
 export function AudienceSection() {
   return (
-    <section aria-labelledby="audience-heading" className="pb-16 sm:pb-24">
+    <section
+      id="sobre"
+      aria-labelledby="audience-heading"
+      className="scroll-mt-28 pb-16 sm:pb-24"
+    >
       <div className="container-shell">
         <div className="grid gap-8 border-y border-border py-10 lg:grid-cols-2 lg:gap-16">
           <h2

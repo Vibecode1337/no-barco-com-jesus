@@ -4,14 +4,14 @@ const requiredVariables = [
   ['NEXT_PUBLIC_SITE_URL', 'domínio definitivo com HTTPS'],
   ['NEXT_PUBLIC_SITE_DESCRIPTION', 'descrição oficial do livro'],
   ['NEXT_PUBLIC_SOCIAL_IMAGE_URL', 'imagem social oficial'],
-  ['NEXT_PUBLIC_WHATSAPP_URL', 'link oficial do WhatsApp'],
-  ['NEXT_PUBLIC_AMAZON_URL', 'link oficial do e-book na Amazon'],
 ];
 
 const missingVariables = requiredVariables.filter(([name]) => {
   const value = process.env[name]?.trim() ?? '';
   return (
-    !value || value.includes('PLACEHOLDER') || !value.startsWith('https://')
+    !value ||
+    value.includes('PLACEHOLDER') ||
+    (name !== 'NEXT_PUBLIC_SITE_DESCRIPTION' && !value.startsWith('https://'))
   );
 });
 

@@ -44,25 +44,6 @@ export function AboutBook() {
                 </p>
               </div>
             </div>
-
-            <div className="about-editorial__grid">
-              <article>
-                <span aria-hidden="true">03</span>
-                <h3 className="label-title mt-8">Temas abordados</h3>
-                <ul className="mt-5 space-y-4 text-sm leading-6 text-muted-foreground">
-                  {siteContent.about.themes.map((theme) => (
-                    <li key={theme}>{theme}</li>
-                  ))}
-                </ul>
-              </article>
-              <article id="sobre" className="scroll-mt-28">
-                <span aria-hidden="true">04</span>
-                <h3 className="label-title mt-8">Para quem é indicado</h3>
-                <p className="mt-5 text-sm leading-7 text-muted-foreground">
-                  {siteContent.about.audience}
-                </p>
-              </article>
-            </div>
           </div>
         </div>
       </div>

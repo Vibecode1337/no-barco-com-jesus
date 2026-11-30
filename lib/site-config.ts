@@ -1,8 +1,4 @@
-const whatsappMessage =
-  'Olá! Tenho interesse em comprar o livro físico No Barco com Jesus.';
-const whatsappNumber = '+55 22 99836-0822';
-const defaultWhatsappUrl = `https://wa.me/5522998360822?text=${encodeURIComponent(whatsappMessage)}`;
-const defaultAmazonUrl = 'https://a.co/d/0gKmPqMr';
+const instagramHandle = '@simone.leitee';
 const placeholderDescription =
   'Em No Barco com Jesus, Simone Leite conduz uma jornada de fé, acolhimento e reconstrução interior diante da rejeição, das perdas e do luto.';
 
@@ -18,8 +14,8 @@ export const siteConfig = {
   title: 'No Barco com Jesus',
   subtitle: 'Da rejeição à paz que restaura o coração',
   author: 'Simone Leite',
-  instagramUrl: 'https://www.instagram.com/simone.leitee_/',
-  instagramHandle: '@simone.leitee_',
+  instagramUrl: `https://www.instagram.com/${instagramHandle.slice(1)}/`,
+  instagramHandle,
   siteName: 'No Barco com Jesus — Simone Leite',
   siteUrl,
   siteDescription,
@@ -28,10 +24,11 @@ export const siteConfig = {
     'https://no-barco-com-jesus.vercel.app/og.png',
   indexingEnabled:
     isPublicUrl && !siteDescription.toUpperCase().includes('[PLACEHOLDER'),
-  whatsappNumber,
-  whatsappMessage,
-  whatsappUrl: process.env.NEXT_PUBLIC_WHATSAPP_URL ?? defaultWhatsappUrl,
-  amazonUrl: process.env.NEXT_PUBLIC_AMAZON_URL ?? defaultAmazonUrl,
+  whatsappNumber: '(22) 99615-6377',
+  supportEmail: 'si.leite.psi@gmail.com',
+  kiwifyUrl: 'https://pay.kiwify.com.br/3zqEfmo',
+  whatsappUrl: 'https://wa.me/5522996156377',
+  amazonUrl: 'https://www.amazon.com.br/dp/B0FZQFS77Y',
   metaPixelId,
   metaPixelEnabled: /^\d+$/.test(metaPixelId),
 } as const;

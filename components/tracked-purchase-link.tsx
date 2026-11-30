@@ -4,7 +4,7 @@ type TrackedPurchaseLinkProps = {
   ariaLabel?: string;
   children: ReactNode;
   className: string;
-  destination: 'amazon' | 'whatsapp';
+  destination: 'amazon' | 'kiwify' | 'whatsapp';
   href: string;
 };
 
