@@ -1,4 +1,4 @@
-const instagramHandle = '@simone.leitee';
+const instagramHandle = '@simone.leitee_';
 const placeholderDescription =
   'Em No Barco com Jesus, Simone Leite conduz uma jornada de fé, acolhimento e reconstrução interior diante da rejeição, das perdas e do luto.';
 
@@ -27,6 +27,7 @@ export const siteConfig = {
   whatsappNumber: '(22) 99615-6377',
   supportEmail: 'si.leite.psi@gmail.com',
   kiwifyUrl: 'https://pay.kiwify.com.br/3zqEfmo',
+  kiwifyRefundUrl: 'https://reembolso.kiwify.com.br/',
   whatsappUrl: 'https://wa.me/5522996156377',
   amazonUrl: 'https://www.amazon.com.br/dp/B0FZQFS77Y',
   metaPixelId,

@@ -30,17 +30,12 @@ export function BuySection() {
             <div className="purchase-card__content">
               <div className="purchase-card__edition">
                 <span>01</span>
-                <p className="eyebrow">E-book · Kiwify</p>
+                <p className="eyebrow">E-book pela Kiwify</p>
               </div>
               <h3>{siteContent.purchase.kiwifyHeading}</h3>
               <p className="purchase-card__description">
                 {siteContent.purchase.kiwifyDescription}
               </p>
-              <ul className="purchase-card__details">
-                {siteContent.purchase.kiwifyDetails.map((detail) => (
-                  <li key={detail}>{detail}</li>
-                ))}
-              </ul>
               <div className="purchase-card__price">
                 <span>Valor</span>
                 <strong>{siteContent.purchase.kiwifyPrice}</strong>
@@ -64,6 +59,14 @@ export function BuySection() {
                   <span>{siteContent.purchase.kiwifyUnavailable}</span>
                 </span>
               )}
+              <p className="purchase-card__note">
+                {siteContent.purchase.kiwifyAccess}
+              </p>
+              <ul className="purchase-card__details">
+                {siteContent.purchase.kiwifyDetails.map((detail) => (
+                  <li key={detail}>{detail}</li>
+                ))}
+              </ul>
             </div>
           </article>
 
@@ -77,7 +80,7 @@ export function BuySection() {
             <div className="purchase-card__content">
               <div className="purchase-card__edition">
                 <span>02</span>
-                <p className="eyebrow">Livro físico</p>
+                <p className="eyebrow">Livro físico autografado</p>
               </div>
               <h3>{siteContent.purchase.physicalHeading}</h3>
               <p className="purchase-card__description">
@@ -112,9 +115,7 @@ export function BuySection() {
                 </span>
               )}
               <p className="purchase-card__note">
-                {siteConfig.whatsappUrl
-                  ? `Compra e consulta de envio pelo número ${siteConfig.whatsappNumber}`
-                  : '[PLACEHOLDER: WhatsApp oficial ainda não fornecido]'}
+                {siteContent.purchase.physicalShipping}
               </p>
             </div>
           </article>
@@ -127,7 +128,7 @@ export function BuySection() {
             <div className="purchase-card__content">
               <div className="purchase-card__edition">
                 <span>03</span>
-                <p className="eyebrow">E-book · Amazon</p>
+                <p className="eyebrow">E-book Kindle pela Amazon</p>
               </div>
               <h3>{siteContent.purchase.ebookHeading}</h3>
               <p className="purchase-card__description">

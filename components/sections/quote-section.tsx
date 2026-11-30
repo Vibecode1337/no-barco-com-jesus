@@ -5,7 +5,7 @@ export function QuoteSection() {
   return (
     <section
       id="trecho"
-      className="quote-section section-space scroll-mt-24 overflow-hidden"
+      className="quote-section scroll-mt-24 overflow-hidden py-16 sm:py-20 lg:py-24"
     >
       <div className="container-shell relative">
         <span className="quote-mark" aria-hidden="true">

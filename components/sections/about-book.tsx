@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { KiwifyPurchaseLink } from '@/components/purchase-links';
 import { siteContent } from '@/lib/site-content';
 
 export function AboutBook() {
@@ -9,9 +10,6 @@ export function AboutBook() {
           <header className="lg:sticky lg:top-32 lg:self-start">
             <p className="eyebrow">Conheça a obra</p>
             <h2 className="section-title mt-5">{siteContent.about.heading}</h2>
-            <p className="mt-7 max-w-sm text-sm leading-7 text-muted-foreground">
-              Da rejeição à paz que restaura o coração.
-            </p>
             <figure className="about-author-photo mt-10">
               <Image
                 alt="Simone Leite lendo No Barco com Jesus"
@@ -24,26 +22,16 @@ export function AboutBook() {
             </figure>
           </header>
 
-          <div className="about-editorial">
-            <div className="about-editorial__lead">
-              <span aria-hidden="true">01</span>
-              <div>
-                <h3 className="label-title">Sobre o que é o livro</h3>
-                <p className="editorial-lead mt-5">
-                  {siteContent.about.introduction}
-                </p>
-              </div>
-            </div>
-
-            <div className="about-editorial__row">
-              <span aria-hidden="true">02</span>
-              <div>
-                <h3 className="label-title">Proposta da obra</h3>
-                <p className="mt-5 text-base leading-8 text-muted-foreground">
-                  {siteContent.about.proposition}
-                </p>
-              </div>
-            </div>
+          <div className="about-editorial space-y-5 py-7 text-base leading-8 text-muted-foreground sm:py-9">
+            {siteContent.about.paragraphs.map((paragraph, index) => (
+              <p
+                key={paragraph}
+                className={index === 0 ? 'editorial-lead' : undefined}
+              >
+                {paragraph}
+              </p>
+            ))}
+            <KiwifyPurchaseLink className="mt-2" />
           </div>
         </div>
       </div>

@@ -11,11 +11,8 @@ export function ReviewsSection() {
         <header className="reviews-header">
           <div>
             <p className="eyebrow">Avaliações dos leitores</p>
-            <h2 className="section-title mt-5">
-              O que fica depois da leitura.
-            </h2>
+            <h2 className="section-title mt-5">O que fica depois da leitura</h2>
           </div>
-          <p className="reviews-header__intro">{siteContent.reviewsHeading}</p>
         </header>
 
         <div className="reviews-grid mt-12">

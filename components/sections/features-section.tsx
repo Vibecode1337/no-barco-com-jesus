@@ -30,9 +30,11 @@ export function FeaturesSection() {
                   <h3 className="font-heading text-2xl leading-tight sm:text-3xl">
                     {item.title}
                   </h3>
-                  <p className="mt-5 max-w-sm text-sm leading-7 text-background/58">
-                    {item.description}
-                  </p>
+                  <div className="mt-5 max-w-sm space-y-4 text-base leading-7 text-background/80">
+                    {item.paragraphs.map((paragraph) => (
+                      <p key={paragraph}>{paragraph}</p>
+                    ))}
+                  </div>
                 </div>
               </article>
             );

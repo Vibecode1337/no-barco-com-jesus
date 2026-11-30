@@ -36,15 +36,25 @@ export function AuthorSection() {
           <div className="author-details mt-10">
             <div>
               <h3 className="label-title">Biografia</h3>
-              <p className="mt-4 text-base leading-8 text-muted-foreground">
-                {siteContent.author.biography}
-              </p>
+              {siteContent.author.biography.map((paragraph) => (
+                <p
+                  key={paragraph}
+                  className="mt-4 text-base leading-8 text-muted-foreground"
+                >
+                  {paragraph}
+                </p>
+              ))}
             </div>
             <div>
               <h3 className="label-title">Trajetória profissional</h3>
-              <p className="mt-4 text-sm leading-7 text-muted-foreground">
-                {siteContent.author.professional}
-              </p>
+              {siteContent.author.professional.map((paragraph) => (
+                <p
+                  key={paragraph}
+                  className="mt-4 text-base leading-8 text-muted-foreground"
+                >
+                  {paragraph}
+                </p>
+              ))}
             </div>
           </div>
 

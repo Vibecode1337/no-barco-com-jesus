@@ -25,21 +25,32 @@ export function FaqSection() {
                   <Plus aria-hidden="true" />
                 </span>
               </summary>
-              <p>
-                {item.answer}
-                {'supportEmail' in item ? (
-                  <>
-                    {' '}
-                    <a
-                      className="break-words underline underline-offset-4"
-                      href={`mailto:${siteConfig.supportEmail}`}
-                    >
-                      {siteConfig.supportEmail}
-                    </a>
-                    .
-                  </>
-                ) : null}
-              </p>
+              <p>{item.answer}</p>
+              {'kiwifyRefund' in item ? (
+                <p>
+                  Para compras pela Kiwify, você pode{' '}
+                  <a
+                    className="underline underline-offset-4"
+                    href={siteConfig.kiwifyRefundUrl}
+                  >
+                    solicitar o reembolso pelo formulário da Kiwify
+                  </a>{' '}
+                  em até 7 dias corridos após a compra.
+                </p>
+              ) : null}
+              {'detail' in item ? <p>{item.detail}</p> : null}
+              {'supportEmail' in item ? (
+                <p>
+                  Suporte ao e-book:{' '}
+                  <a
+                    className="break-words underline underline-offset-4"
+                    href={`mailto:${siteConfig.supportEmail}`}
+                  >
+                    {siteConfig.supportEmail}
+                  </a>
+                  .
+                </p>
+              ) : null}
             </details>
           ))}
         </div>

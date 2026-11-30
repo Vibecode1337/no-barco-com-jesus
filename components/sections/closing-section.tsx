@@ -1,5 +1,5 @@
 import { BookPlaceholder } from '@/components/book-placeholder';
-import { PurchaseLinks } from '@/components/purchase-links';
+import { KiwifyPurchaseLink } from '@/components/purchase-links';
 import { siteContent } from '@/lib/site-content';
 
 export function ClosingSection() {
@@ -13,13 +13,20 @@ export function ClosingSection() {
           <p className="text-xs font-semibold uppercase tracking-[.2em] text-primary-foreground/60">
             O próximo capítulo começa aqui
           </p>
-          <h2 className="mt-6 max-w-3xl font-heading text-4xl leading-[1.02] tracking-[-.035em] sm:text-6xl lg:text-7xl">
+          <h2 className="mt-6 max-w-3xl font-heading text-4xl leading-[1.08] tracking-[-.035em] sm:text-5xl lg:text-6xl">
             {siteContent.closing.heading}
           </h2>
-          <p className="mt-6 max-w-xl text-sm leading-7 text-primary-foreground/65">
-            {siteContent.closing.description}
+          <div className="mt-6 max-w-xl space-y-4 text-base leading-7 text-primary-foreground/90">
+            {siteContent.closing.paragraphs.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
+          <KiwifyPurchaseLink className="mt-9 bg-primary-foreground text-primary hover:bg-primary-foreground/90" />
+          <p className="mt-4 text-sm leading-6 text-primary-foreground">
+            <a href="#comprar" className="underline underline-offset-4">
+              Também disponível na Amazon e em edição física autografada.
+            </a>
           </p>
-          <PurchaseLinks className="mt-9 [&_.button--primary]:bg-primary-foreground [&_.button--primary]:text-primary [&_.button--secondary]:border-primary-foreground/35 [&_.button--secondary]:text-primary-foreground" />
         </div>
       </div>
     </section>
